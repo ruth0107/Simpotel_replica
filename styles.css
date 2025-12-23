@@ -1,0 +1,186 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+.navbar {
+    background-color: #ff8a80;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    position: relative;
+    width: 100%;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-family: "Georgia", serif; 
+    font-weight: 900; 
+    font-size: 18px;
+    margin: 0 20px;
+    text-transform: capitalize;
+}
+
+
+.custom-hamburger {
+    position: absolute;
+    right: 40px;
+    width: 32px;
+    height: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.custom-hamburger span,
+.custom-hamburger::before,
+.custom-hamburger::after {
+    content: "";
+    height: 6px; 
+    width: 100%;
+    background-color: black;
+    border-radius: 3px;
+}
+.custom-hamburger::before { content: ""; }
+.custom-hamburger::after { content: ""; }
+
+
+.hero-container {
+    display: flex;
+    height: 550px;
+    width: 100%;
+}
+
+.hero-left {
+    flex: 1; 
+    background: linear-gradient(to right, #fff9c4, #ffcdd2); 
+    padding: 0 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-left h1 {
+    font-family: 'Trebuchet MS', sans-serif; 
+    font-weight: 900;
+    font-size: 58px;
+    color: #212121;
+    margin-bottom: 25px;
+    letter-spacing: -2px;
+}
+
+.hero-left p {
+    font-family: 'Verdana', sans-serif; 
+    font-size: 14px;
+    line-height: 1.8;
+    color: #333;
+    max-width: 450px;
+    margin-bottom: 40px;
+}
+
+.btn-primary {
+    background-color: #ff8a80;
+    border: none;
+    color: white;
+    padding: 15px 40px;
+    font-family: 'Verdana', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.hero-right {
+    flex: 1; 
+    background-image: url('pexels-robin-stickel-70497.jpg'); 
+    background-size: cover;
+    background-position: center;
+}
+
+
+.gallery-section {
+    min-height: 800px;
+    background: linear-gradient(to bottom, #fff9c4, #f8bbd0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 5%;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 280px 280px 1fr; 
+    gap: 30px;
+    align-items: center;
+    max-width: 1300px;
+    width: 100%;
+}
+
+.grid-col-left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.img-box {
+    background-color: #ddd;
+    background-size: cover;
+    background-position: center;
+}
+
+.img-small {
+    width: 280px;
+    height: 220px;
+}
+
+.img-large {
+    width: 280px;
+    height: 470px; 
+}
+
+
+.stage-img { background-image: url('pexels-rachel-claire-6752433.jpg'); }
+.outdoor-img { background-image: url('pexels-eva-bronzini-6141651.jpg'); }
+.food-img { background-image: url('pexels-mister-mister-3434523.jpg'); }
+
+
+.pink-box {
+    background-color: #ff8a80;
+    padding: 60px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.box-label {
+    font-family: 'Verdana', sans-serif;
+    font-size: 12px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.pink-box h2 {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.click-link {
+    text-decoration: none;
+    color: black;
+    font-family: 'Verdana', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+}
